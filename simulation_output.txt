@@ -1,0 +1,21 @@
+=====================================
+   ARRAY-BASED STUDENT MARKS SYSTEM  
+=====================================
+
+Enter number of students (max 100): 
+Enter marks of 5 students:
+Student 1: Student 2: Student 3: Student 4: Student 5: 
+========== RESULTS ==========
+Total Students : 5
+Average Marks  : 59.00
+Highest Marks  : 100.00
+Lowest Marks   : 20.00
+Pass Count     : 3
+Fail Count     : 2
+=============================
+
+Students who failed (marks < 40):
+Student 3 : 35.00
+Student 5 : 20.00
+
+End of program.
